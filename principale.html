@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aimé Césaire</title>
+  <script src="javasript.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>AHOTONHOU <span class="highlight">Aimé Césaire Charlemagne</span></h1>
+    <nav>
+      <a href="principale.html" title="Page d'accueil">Accueil</a>
+      <a href="#propos" title="A propos de moi">À propos</a>
+      <a href="#projets" title="Mes projets">Projets</a>
+      <a href="#contact" title="Mes contacts et autres">Contact</a>
+      <a href="#compétences" title="Mes compétences">Compétences</a>
+    </nav>
+  </header>
+
+  <!-- MAIN Pour tout le contenu -->
+  <main>
+    <!-- SECTION INTROductive -->
+    <section id="intro">
+      <div class="text">
+        <p>
+          Je suis <span class="maman">AHOTONHOU  Aimé Césaire Charlemagne</span>, élève ingénieur en fin des classes préparatoires et en début de cycle option Génie Mathématique et Modélisation.
+          Je suis développeur en devenir, passionné par le web et le mobile.
+        </p>
+        <a href="#projets" title="Voir quelques-uns de mes projets" class="btn">Voir mes projets</a>
+      </div>
+      <img src="img.jpg" alt="Portrait de Aimé Césaire">
+    </section>
+
+    <!-- SECTION A PROPOS -->
+    <section id="propos">
+      <div class="text">
+        <h2>À propos</h2>
+        <p>
+          Je suis  <span class="maman">AHOTONHOU  Aimé Césaire Charlemagne</span>, élève ingénieur en fin des classes préparatoires et en début de cycle option Génie Mathématique et Modélisation.
+          Je suis <span class="maman">développeur</span> passionné par la création de sites web modernes et interactifs.
+          Je transforme mes idées en projets concrets.
+        </p>
+        <a href="cv.pdf" title="Télécharger mon CV" class="btn">Télécharger mon CV</a>
+      </div>
+      <img src="img2.jpg" alt="Image de AHOTONHOU Aimé">
+    </section>
+
+    <!--Section mes projets-->
+
+    <section id="projets">
+        <h3>Mes Projets</h3>
+        <div class="projets-container">
+          <div class="projet-card">
+            <p>
+              <strong>Premier projet :</strong> SmartSchool est une application innovante de
+              numérisation du système éducatif au Bénin. Elle gère inscriptions, notes, bulletins, moyennes
+              et emplois du temps, facilitant la communication et la transparence.
+            </p>
+            <a href="gs.pptx" class="btn">Voir plus sur ce projet</a>
+          </div>
+      
+          <div class="projet-card">
+            <p>
+              <strong>Second projet :</strong> Projet de gestion de crédit bancaire avec analyse des risques
+              liés aux prêts, pour optimiser la sécurité financière et la prise de décision.<strong>Projet en cours de développement</strong>
+            </p>
+          </div>
+          <div class="projet-card">
+            <p>
+                <strong>projets 3:</strong> Un projet d'écriture de Testament et de partage de Bien en ligne:
+                 c'est un projet en cours de créaction. Nous allons mettre à votre disposition d'ici peu  
+            </p>
+           </div>
+
+           <div class="projet-card">
+            <p>
+                <strong>projets 3:</strong> Un petit jeu clée avec HTML, CSS et JAVASCRIP que vous pouvez essayer de jouer pour votre distraction 
+            </p>
+            <a href="calculateur.html" class="btn">Jouez à ce jeu</a>
+           </div>
+        </div>
+      </section>
+
+      <!-- Section mes compétences -->
+      <section class="skills-section" id="compétences">
+        <h4>Mes compétences</h4>
+        <div class="projets-cont">
+            <dl>
+                <dt>Mathlab</dt>
+                <dd><div class="progress-bar"><div class="progress" style="width:60%"></div></div></dd>
+    
+                <dt>Autocad</dt>
+                <dd><div class="progress-bar"><div class="progress" style="width:65%"></div></div></dd>
+    
+                <dt>Python</dt>
+                <dd><div class="progress-bar"><div class="progress" style="width:60%"></div></div></dd>
+    
+                <dt>Outils de création de carte mentale (Gitmind)</dt>
+                <dd><div class="progress-bar"><div class="progress" style="width:75%"></div></div></dd>
+    
+                <dt>Algorithmique</dt>
+                <dd><div class="progress-bar"><div class="progress" style="width:60%"></div></div></dd>
+            </dl>
+    
+            <dl>
+                <dt>HTML</dt>
+                <dd><div class="progress-bar"><div class="progress" style="width:50%"></div></div></dd>
+    
+                <dt>CSS</dt>
+                <dd><div class="progress-bar"><div class="progress" style="width:70%"></div></div></dd>
+    
+                <dt>JavaScript</dt>
+                <dd><div class="progress-bar"><div class="progress" style="width:50%"></div></div></dd>
+    
+                <dt>Java</dt>
+                <dd><div class="progress-bar"><div class="progress" style="width:75%"></div></div></dd>
+
+
+                <dt>Pilotage de drone</dt>
+                <dd><div class="progress-bar"><div class="progress" style="width:75%"></div></div></dd>
+    
+                <dt>C</dt>
+                <dd><div class="progress-bar"><div class="progress" style="width:50%"></div></div></dd>
+    
+                <dt>VS Code</dt>
+                <dd><div class="progress-bar"><div class="progress" style="width:50%"></div></div></dd>
+            </dl>
+        </div>
+    </section>
+    
+    
+    
+    <!--Section: formulaire pour m'écrire-->
+    
+    <section id="contact">
+        <h2>
+          Vous avez un <span class="maman">projet en tête</span> ?<br>
+          N'hésitez pas à me <span class="maman">contacter</span>
+        </h2>
+      
+        <form action="#" method="post" onsubmit="validerformulaire()">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="prenom">Votre prénom</label>
+              <input type="text" id="prenom" name="prenom" placeholder="Votre Prénom">
+            </div>
+      
+            <div class="form-group">
+              <label for="nom">Votre nom</label>
+              <input type="text" id="nom" name="nom" placeholder="Votre Nom">
+            </div>
+          </div>
+      
+          <div class="form-group">
+            <label for="sujet">Votre sujet</label>
+            <input type="text" id="sujet" name="sujet" placeholder="Entrez votre sujet">
+          </div>
+      
+          <div class="form-group">
+            <textarea id="message" name="message" placeholder="Écrivez votre message ici !"></textarea>
+          </div>
+      
+          <button type="submit" class="btn">Envoyer</button>
+        </form>
+      </section>
+      
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 AHOTONHOU Aimé Césaire Charlemagne - Tous droits réservés</p>
+  </footer>
+</body>
+</html>
